@@ -1,0 +1,192 @@
+2026-07-07 00:15:21 [INFO] job_application_bot (main.py:92): Initializing Job Application Automation System...
+2026-07-07 00:15:21 [INFO] job_application_bot (main.py:94): NOTE: RUNNING IN DRY-RUN MODE. No emails will be sent.
+2026-07-07 00:15:21 [INFO] job_application_bot (main.py:102): Resume not found at D:\Job Bot\job_application_bot\resume\resume.pdf. Generating dummy resume for dry-run...
+2026-07-07 00:15:21 [INFO] modules.utils (utils.py:134): Generated professional dummy PDF resume using ReportLab at: D:\Job Bot\job_application_bot\resume\resume.pdf
+2026-07-07 00:15:21 [INFO] modules.job_loader (job_loader.py:40): Loading jobs from D:\Job Bot\job_application_bot\data\jobs.csv...
+2026-07-07 00:15:21 [INFO] modules.job_loader (job_loader.py:64): Successfully loaded 7 jobs from CSV.
+2026-07-07 00:15:21 [INFO] modules.job_filter (job_filter.py:40): Filtering jobs with criteria:
+2026-07-07 00:15:21 [INFO] modules.job_filter (job_filter.py:41):   - Title contains: 'Java Developer'
+2026-07-07 00:15:21 [INFO] modules.job_filter (job_filter.py:42):   - Employment Type contains: 'Contract'
+2026-07-07 00:15:21 [INFO] modules.job_filter (job_filter.py:43):   - Posted within: 24 hours
+2026-07-07 00:15:21 [INFO] modules.job_filter (job_filter.py:68): Filtering complete: 4 of 7 jobs matched.
+2026-07-07 00:15:21 [INFO] modules.duplicate_checker (duplicate_checker.py:27): No application log found at D:\Job Bot\job_application_bot\output\application_log.csv. Assuming no duplicates exist yet.
+2026-07-07 00:15:21 [INFO] job_application_bot (main.py:223): [DRY-RUN] Simulating email send to recruiter1@gmail.com
+2026-07-07 00:15:21 [INFO] job_application_bot (main.py:223): [DRY-RUN] Simulating email send to recruiter2@gmail.com
+2026-07-07 00:15:21 [INFO] job_application_bot (main.py:223): [DRY-RUN] Simulating email send to recruiter3@gmail.com
+2026-07-07 00:15:21 [ERROR] job_application_bot (main.py:176): Skipping job: Invalid recruiter email format 'invalid-email-format' for company 'Future Corp'
+2026-07-07 00:15:21 [INFO] job_application_bot (main.py:275): Job Application Automation Run Finished.
+2026-07-07 00:15:21 [INFO] job_application_bot (main.py:276): Summary -> Sent: 3, Skipped: 0, Failed: 1
+2026-07-07 00:15:26 [INFO] job_application_bot (main.py:92): Initializing Job Application Automation System...
+2026-07-07 00:15:26 [INFO] job_application_bot (main.py:94): NOTE: RUNNING IN DRY-RUN MODE. No emails will be sent.
+2026-07-07 00:15:26 [INFO] modules.job_loader (job_loader.py:40): Loading jobs from D:\Job Bot\job_application_bot\data\jobs.csv...
+2026-07-07 00:15:26 [INFO] modules.job_loader (job_loader.py:64): Successfully loaded 7 jobs from CSV.
+2026-07-07 00:15:26 [INFO] modules.job_filter (job_filter.py:40): Filtering jobs with criteria:
+2026-07-07 00:15:26 [INFO] modules.job_filter (job_filter.py:41):   - Title contains: 'Java Developer'
+2026-07-07 00:15:26 [INFO] modules.job_filter (job_filter.py:42):   - Employment Type contains: 'Contract'
+2026-07-07 00:15:26 [INFO] modules.job_filter (job_filter.py:43):   - Posted within: 24 hours
+2026-07-07 00:15:26 [INFO] modules.job_filter (job_filter.py:68): Filtering complete: 4 of 7 jobs matched.
+2026-07-07 00:15:26 [INFO] modules.duplicate_checker (duplicate_checker.py:54): Loaded 4 unique applied email address(es) from history.
+2026-07-07 00:15:26 [INFO] job_application_bot (main.py:190): Skipping email to recruiter1@gmail.com - Already applied.
+2026-07-07 00:15:26 [INFO] job_application_bot (main.py:190): Skipping email to recruiter2@gmail.com - Already applied.
+2026-07-07 00:15:26 [INFO] job_application_bot (main.py:190): Skipping email to recruiter3@gmail.com - Already applied.
+2026-07-07 00:15:26 [ERROR] job_application_bot (main.py:176): Skipping job: Invalid recruiter email format 'invalid-email-format' for company 'Future Corp'
+2026-07-07 00:15:26 [INFO] job_application_bot (main.py:275): Job Application Automation Run Finished.
+2026-07-07 00:15:26 [INFO] job_application_bot (main.py:276): Summary -> Sent: 0, Skipped: 3, Failed: 1
+2026-07-07 00:17:21 [INFO] job_application_bot (main.py:92): Initializing Job Application Automation System...
+2026-07-07 00:17:21 [INFO] job_application_bot (main.py:94): NOTE: RUNNING IN DRY-RUN MODE. No emails will be sent.
+2026-07-07 00:17:21 [INFO] modules.job_loader (job_loader.py:40): Loading jobs from D:\Job Bot\job_application_bot\data\jobs.csv...
+2026-07-07 00:17:21 [INFO] modules.job_loader (job_loader.py:64): Successfully loaded 7 jobs from CSV.
+2026-07-07 00:17:21 [INFO] modules.job_filter (job_filter.py:40): Filtering jobs with criteria:
+2026-07-07 00:17:21 [INFO] modules.job_filter (job_filter.py:41):   - Title contains: 'Java Developer'
+2026-07-07 00:17:21 [INFO] modules.job_filter (job_filter.py:42):   - Employment Type contains: 'Contract'
+2026-07-07 00:17:21 [INFO] modules.job_filter (job_filter.py:43):   - Posted within: 24 hours
+2026-07-07 00:17:21 [INFO] modules.job_filter (job_filter.py:68): Filtering complete: 4 of 7 jobs matched.
+2026-07-07 00:17:21 [INFO] modules.duplicate_checker (duplicate_checker.py:54): Loaded 4 unique applied email address(es) from history.
+2026-07-07 00:17:21 [INFO] job_application_bot (main.py:190): Skipping email to recruiter1@gmail.com - Already applied.
+2026-07-07 00:17:21 [INFO] job_application_bot (main.py:190): Skipping email to recruiter2@gmail.com - Already applied.
+2026-07-07 00:17:21 [INFO] job_application_bot (main.py:190): Skipping email to recruiter3@gmail.com - Already applied.
+2026-07-07 00:17:21 [ERROR] job_application_bot (main.py:176): Skipping job: Invalid recruiter email format 'invalid-email-format' for company 'Future Corp'
+2026-07-07 00:17:21 [INFO] job_application_bot (main.py:275): Job Application Automation Run Finished.
+2026-07-07 00:17:21 [INFO] job_application_bot (main.py:276): Summary -> Sent: 0, Skipped: 3, Failed: 1
+2026-07-07 00:17:47 [INFO] job_application_bot (main.py:92): Initializing Job Application Automation System...
+2026-07-07 00:17:47 [INFO] job_application_bot (main.py:94): NOTE: RUNNING IN DRY-RUN MODE. No emails will be sent.
+2026-07-07 00:17:47 [INFO] modules.job_loader (job_loader.py:40): Loading jobs from D:\Job Bot\job_application_bot\data\jobs.csv...
+2026-07-07 00:17:47 [INFO] modules.job_loader (job_loader.py:64): Successfully loaded 7 jobs from CSV.
+2026-07-07 00:17:47 [INFO] modules.job_filter (job_filter.py:40): Filtering jobs with criteria:
+2026-07-07 00:17:47 [INFO] modules.job_filter (job_filter.py:41):   - Title contains: 'Java Developer'
+2026-07-07 00:17:47 [INFO] modules.job_filter (job_filter.py:42):   - Employment Type contains: 'Contract'
+2026-07-07 00:17:47 [INFO] modules.job_filter (job_filter.py:43):   - Posted within: 24 hours
+2026-07-07 00:17:47 [INFO] modules.job_filter (job_filter.py:68): Filtering complete: 4 of 7 jobs matched.
+2026-07-07 00:17:47 [INFO] modules.duplicate_checker (duplicate_checker.py:54): Loaded 4 unique applied email address(es) from history.
+2026-07-07 00:17:47 [INFO] job_application_bot (main.py:190): Skipping email to recruiter1@gmail.com - Already applied.
+2026-07-07 00:17:47 [INFO] job_application_bot (main.py:190): Skipping email to recruiter2@gmail.com - Already applied.
+2026-07-07 00:17:47 [INFO] job_application_bot (main.py:190): Skipping email to recruiter3@gmail.com - Already applied.
+2026-07-07 00:17:47 [ERROR] job_application_bot (main.py:176): Skipping job: Invalid recruiter email format 'invalid-email-format' for company 'Future Corp'
+2026-07-07 00:17:47 [INFO] job_application_bot (main.py:275): Job Application Automation Run Finished.
+2026-07-07 00:17:47 [INFO] job_application_bot (main.py:276): Summary -> Sent: 0, Skipped: 3, Failed: 1
+2026-07-07 00:21:50 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:21:50 [INFO] job_application_bot.worker (worker.py:67): Resume not found at dummy_resume.pdf. Generating dummy resume for dry-run...
+2026-07-07 00:21:50 [INFO] modules.utils (utils.py:134): Generated professional dummy PDF resume using ReportLab at: dummy_resume.pdf
+2026-07-07 00:21:50 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:21:50 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 1 job(s).
+2026-07-07 00:21:50 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 1 matching jobs in database.
+2026-07-07 00:21:50 [INFO] job_application_bot.worker (worker.py:154): Worker: [DRY-RUN] Simulating application email to alice@techcorp.com
+2026-07-07 00:21:50 [INFO] job_application_bot.worker (worker.py:195): Worker: Completed pipeline. Sent: 1, Skipped: 0, Failed: 0
+2026-07-07 00:21:50 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:21:50 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:21:50 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 1 job(s).
+2026-07-07 00:21:50 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 1 matching jobs in database.
+2026-07-07 00:21:50 [INFO] job_application_bot.worker (worker.py:134): Worker: Already applied to recruiter email 'alice@techcorp.com'. Skipping.
+2026-07-07 00:21:50 [INFO] job_application_bot.worker (worker.py:195): Worker: Completed pipeline. Sent: 0, Skipped: 1, Failed: 0
+2026-07-07 00:22:10 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:22:10 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:22:10 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 1 job(s).
+2026-07-07 00:22:10 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 1 matching jobs in database.
+2026-07-07 00:22:10 [INFO] job_application_bot.worker (worker.py:154): Worker: [DRY-RUN] Simulating application email to bob@datasoft.com
+2026-07-07 00:22:10 [INFO] job_application_bot.worker (worker.py:195): Worker: Completed pipeline. Sent: 1, Skipped: 0, Failed: 0
+2026-07-07 00:22:10 [INFO] httpx (_client.py:1025): HTTP Request: GET http://testserver/api/stats "HTTP/1.1 200 OK"
+2026-07-07 00:22:10 [INFO] httpx (_client.py:1025): HTTP Request: GET http://testserver/api/applications "HTTP/1.1 200 OK"
+2026-07-07 00:22:10 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:22:10 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:22:10 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 1 job(s).
+2026-07-07 00:22:10 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 1 matching jobs in database.
+2026-07-07 00:22:10 [INFO] job_application_bot.worker (worker.py:154): Worker: [DRY-RUN] Simulating application email to alice@techcorp.com
+2026-07-07 00:22:10 [INFO] job_application_bot.worker (worker.py:195): Worker: Completed pipeline. Sent: 1, Skipped: 0, Failed: 0
+2026-07-07 00:22:10 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:22:10 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:22:10 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 1 job(s).
+2026-07-07 00:22:10 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 1 matching jobs in database.
+2026-07-07 00:22:10 [INFO] job_application_bot.worker (worker.py:134): Worker: Already applied to recruiter email 'alice@techcorp.com'. Skipping.
+2026-07-07 00:22:10 [INFO] job_application_bot.worker (worker.py:195): Worker: Completed pipeline. Sent: 0, Skipped: 1, Failed: 0
+2026-07-07 00:22:21 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:22:21 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:22:21 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 0 job(s).
+2026-07-07 00:22:21 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 0 matching jobs in database.
+2026-07-07 00:24:52 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:24:52 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:24:52 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 5 job(s).
+2026-07-07 00:24:52 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 5 matching jobs in database.
+2026-07-07 00:24:52 [INFO] job_application_bot.worker (worker.py:154): Worker: [DRY-RUN] Simulating application email to recruiter1@gmail.com
+2026-07-07 00:24:52 [INFO] job_application_bot.worker (worker.py:154): Worker: [DRY-RUN] Simulating application email to recruiter2@gmail.com
+2026-07-07 00:24:52 [INFO] job_application_bot.worker (worker.py:154): Worker: [DRY-RUN] Simulating application email to recruiter3@gmail.com
+2026-07-07 00:24:52 [INFO] job_application_bot.worker (worker.py:154): Worker: [DRY-RUN] Simulating application email to frank@example.com
+2026-07-07 00:24:52 [ERROR] job_application_bot.worker (worker.py:121): Worker: Invalid email 'invalid-email-format' for job ID 7.
+2026-07-07 00:24:52 [INFO] job_application_bot.worker (worker.py:195): Worker: Completed pipeline. Sent: 4, Skipped: 0, Failed: 1
+2026-07-07 00:25:03 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:25:03 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:25:03 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 1 job(s).
+2026-07-07 00:25:03 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 1 matching jobs in database.
+2026-07-07 00:25:03 [INFO] job_application_bot.worker (worker.py:154): Worker: [DRY-RUN] Simulating application email to bob@datasoft.com
+2026-07-07 00:25:03 [INFO] job_application_bot.worker (worker.py:195): Worker: Completed pipeline. Sent: 1, Skipped: 0, Failed: 0
+2026-07-07 00:25:03 [INFO] httpx (_client.py:1025): HTTP Request: GET http://testserver/api/stats "HTTP/1.1 200 OK"
+2026-07-07 00:25:03 [INFO] httpx (_client.py:1025): HTTP Request: GET http://testserver/api/applications "HTTP/1.1 200 OK"
+2026-07-07 00:25:03 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:25:03 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:25:03 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 1 job(s).
+2026-07-07 00:25:03 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 1 matching jobs in database.
+2026-07-07 00:25:03 [INFO] job_application_bot.worker (worker.py:154): Worker: [DRY-RUN] Simulating application email to alice@techcorp.com
+2026-07-07 00:25:03 [INFO] job_application_bot.worker (worker.py:195): Worker: Completed pipeline. Sent: 1, Skipped: 0, Failed: 0
+2026-07-07 00:25:03 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:25:03 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:25:03 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 1 job(s).
+2026-07-07 00:25:03 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 1 matching jobs in database.
+2026-07-07 00:25:03 [INFO] job_application_bot.worker (worker.py:134): Worker: Already applied to recruiter email 'alice@techcorp.com'. Skipping.
+2026-07-07 00:25:03 [INFO] job_application_bot.worker (worker.py:195): Worker: Completed pipeline. Sent: 0, Skipped: 1, Failed: 0
+2026-07-07 00:29:54 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:29:54 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:29:54 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 4 job(s).
+2026-07-07 00:29:54 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 4 matching jobs in database.
+2026-07-07 00:29:54 [INFO] job_application_bot.worker (worker.py:134): Worker: Already applied to recruiter email 'recruiter1@gmail.com'. Skipping.
+2026-07-07 00:29:54 [INFO] job_application_bot.worker (worker.py:134): Worker: Already applied to recruiter email 'recruiter2@gmail.com'. Skipping.
+2026-07-07 00:29:54 [INFO] job_application_bot.worker (worker.py:134): Worker: Already applied to recruiter email 'recruiter3@gmail.com'. Skipping.
+2026-07-07 00:29:54 [ERROR] job_application_bot.worker (worker.py:121): Worker: Invalid email 'invalid-email-format' for job ID 7.
+2026-07-07 00:29:54 [INFO] job_application_bot.worker (worker.py:195): Worker: Completed pipeline. Sent: 0, Skipped: 3, Failed: 1
+2026-07-07 00:38:37 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:38:37 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:38:37 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 4 job(s).
+2026-07-07 00:38:37 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 4 matching jobs in database.
+2026-07-07 00:38:37 [INFO] job_application_bot.worker (worker.py:134): Worker: Already applied to recruiter email 'recruiter1@gmail.com'. Skipping.
+2026-07-07 00:38:37 [INFO] job_application_bot.worker (worker.py:134): Worker: Already applied to recruiter email 'recruiter2@gmail.com'. Skipping.
+2026-07-07 00:38:37 [INFO] job_application_bot.worker (worker.py:134): Worker: Already applied to recruiter email 'recruiter3@gmail.com'. Skipping.
+2026-07-07 00:38:37 [ERROR] job_application_bot.worker (worker.py:121): Worker: Invalid email 'invalid-email-format' for job ID 7.
+2026-07-07 00:38:37 [INFO] job_application_bot.worker (worker.py:195): Worker: Completed pipeline. Sent: 0, Skipped: 3, Failed: 1
+2026-07-07 00:45:43 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:45:43 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:45:43 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 1 job(s).
+2026-07-07 00:45:43 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 1 matching jobs in database.
+2026-07-07 00:45:43 [INFO] job_application_bot.worker (worker.py:154): Worker: [DRY-RUN] Simulating application email to bob@datasoft.com
+2026-07-07 00:45:43 [INFO] job_application_bot.worker (worker.py:195): Worker: Completed pipeline. Sent: 1, Skipped: 0, Failed: 0
+2026-07-07 00:45:43 [INFO] httpx (_client.py:1025): HTTP Request: GET http://testserver/api/stats "HTTP/1.1 200 OK"
+2026-07-07 00:45:43 [INFO] httpx (_client.py:1025): HTTP Request: GET http://testserver/api/applications "HTTP/1.1 200 OK"
+2026-07-07 00:45:43 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:45:43 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:45:43 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 1 job(s).
+2026-07-07 00:45:43 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 1 matching jobs in database.
+2026-07-07 00:45:43 [INFO] job_application_bot.worker (worker.py:154): Worker: [DRY-RUN] Simulating application email to alice@techcorp.com
+2026-07-07 00:45:43 [INFO] job_application_bot.worker (worker.py:195): Worker: Completed pipeline. Sent: 1, Skipped: 0, Failed: 0
+2026-07-07 00:45:43 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:45:43 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:45:43 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 1 job(s).
+2026-07-07 00:45:43 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 1 matching jobs in database.
+2026-07-07 00:45:43 [INFO] job_application_bot.worker (worker.py:134): Worker: Already applied to recruiter email 'alice@techcorp.com'. Skipping.
+2026-07-07 00:45:43 [INFO] job_application_bot.worker (worker.py:195): Worker: Completed pipeline. Sent: 0, Skipped: 1, Failed: 0
+2026-07-07 00:47:37 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:47:37 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:47:37 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 1 job(s).
+2026-07-07 00:47:37 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 1 matching jobs in database.
+2026-07-07 00:47:37 [INFO] job_application_bot.worker (worker.py:158): Worker: [DRY-RUN] Simulating application email to bob@datasoft.com
+2026-07-07 00:47:37 [INFO] job_application_bot.worker (worker.py:199): Worker: Completed pipeline. Sent: 1, Skipped: 0, Failed: 0
+2026-07-07 00:47:37 [INFO] httpx (_client.py:1025): HTTP Request: GET http://testserver/api/stats "HTTP/1.1 200 OK"
+2026-07-07 00:47:37 [INFO] httpx (_client.py:1025): HTTP Request: GET http://testserver/api/applications "HTTP/1.1 200 OK"
+2026-07-07 00:47:37 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:47:37 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:47:37 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 1 job(s).
+2026-07-07 00:47:37 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 1 matching jobs in database.
+2026-07-07 00:47:37 [INFO] job_application_bot.worker (worker.py:158): Worker: [DRY-RUN] Simulating application email to alice@techcorp.com
+2026-07-07 00:47:37 [INFO] job_application_bot.worker (worker.py:199): Worker: Completed pipeline. Sent: 1, Skipped: 0, Failed: 0
+2026-07-07 00:47:37 [INFO] job_application_bot.worker (worker.py:62): Worker: Starting application runner...
+2026-07-07 00:47:37 [INFO] modules.job_filter (job_filter.py:46): Building job filter query...
+2026-07-07 00:47:37 [INFO] modules.job_filter (job_filter.py:71): Database filter query matched 1 job(s).
+2026-07-07 00:47:37 [INFO] job_application_bot.worker (worker.py:88): Worker: Found 1 matching jobs in database.
+2026-07-07 00:47:37 [INFO] job_application_bot.worker (worker.py:134): Worker: Already applied to recruiter email 'alice@techcorp.com'. Skipping.
+2026-07-07 00:47:37 [INFO] job_application_bot.worker (worker.py:199): Worker: Completed pipeline. Sent: 0, Skipped: 1, Failed: 0

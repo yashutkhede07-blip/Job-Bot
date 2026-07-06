@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoJob Apply — AI Job Application Assistant</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom stylesheet -->
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="glass-bg"></div>
+    <div class="app-container">
+        
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-logo">
+                <i class="fa-solid fa-robot logo-icon"></i>
+                <div class="logo-text">
+                    <h1>AutoJob Apply</h1>
+                    <p>AI-Powered Job Application Automation</p>
+                </div>
+            </div>
+            <div class="header-status">
+                <span class="status-indicator online"></span>
+                <span>System Ready</span>
+            </div>
+        </header>
+
+        <!-- Stats Grid -->
+        <section class="stats-grid">
+            <div class="stat-card glass-panel">
+                <div class="stat-icon bg-blue"><i class="fa-solid fa-briefcase"></i></div>
+                <div class="stat-details">
+                    <h3 id="stat-total-jobs">0</h3>
+                    <p>Jobs Found</p>
+                </div>
+            </div>
+            <div class="stat-card glass-panel">
+                <div class="stat-icon bg-green"><i class="fa-solid fa-paper-plane"></i></div>
+                <div class="stat-details">
+                    <h3 id="stat-emails-sent">0</h3>
+                    <p>Emails Sent</p>
+                </div>
+            </div>
+            <div class="stat-card glass-panel">
+                <div class="stat-icon bg-yellow"><i class="fa-solid fa-copy"></i></div>
+                <div class="stat-details">
+                    <h3 id="stat-duplicates">0</h3>
+                    <p>Duplicates Skipped</p>
+                </div>
+            </div>
+            <div class="stat-card glass-panel">
+                <div class="stat-icon bg-red"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                <div class="stat-details">
+                    <h3 id="stat-failed">0</h3>
+                    <p>Failed Applications</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Dashboard Content Split -->
+        <div class="dashboard-layout">
+            
+            <!-- Left Side: Controls & Uploads -->
+            <aside class="control-sidebar">
+                
+                <!-- Import Data Card -->
+                <div class="glass-panel sidebar-card">
+                    <h2><i class="fa-solid fa-file-import"></i> Import Job Postings</h2>
+                    <form id="import-form" class="control-group">
+                        <label for="csv-file" class="file-dropzone">
+                            <i class="fa-solid fa-cloud-arrow-up dropzone-icon"></i>
+                            <span class="dropzone-text">Upload jobs.csv File</span>
+                            <input type="file" id="csv-file" accept=".csv" style="display: none;">
+                        </label>
+                        <p id="file-name-label" class="file-name"></p>
+                        <button type="submit" class="btn btn-secondary w-full" id="btn-import">
+                            <i class="fa-solid fa-upload"></i> Parse and Import CSV
+                        </button>
+                    </form>
+                    <div class="quick-import-box">
+                        <button class="btn btn-link w-full" id="btn-import-default">
+                            <i class="fa-solid fa-database"></i> Load Default jobs.csv
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Run Assistant Filters -->
+                <div class="glass-panel sidebar-card">
+                    <h2><i class="fa-solid fa-sliders"></i> Filter & Run Assistant</h2>
+                    <form id="runner-form">
+                        <div class="form-grid">
+                            <div class="control-item">
+                                <label for="filter-title">Title Keyword</label>
+                                <input type="text" id="filter-title" value="Java Developer" placeholder="e.g. Java Developer">
+                            </div>
+                            <div class="control-item">
+                                <label for="filter-type">Job Type</label>
+                                <input type="text" id="filter-type" value="Contract" placeholder="e.g. Contract">
+                            </div>
+                            <div class="control-item">
+                                <label for="filter-location">Location</label>
+                                <input type="text" id="filter-location" placeholder="e.g. London / Remote">
+                            </div>
+                            <div class="control-item">
+                                <label for="filter-experience">Experience</label>
+                                <input type="text" id="filter-experience" placeholder="e.g. Senior">
+                            </div>
+                            <div class="control-item">
+                                <label for="filter-remote">Remote Status</label>
+                                <select id="filter-remote">
+                                    <option value="">All Types</option>
+                                    <option value="Remote">Remote</option>
+                                    <option value="Hybrid">Hybrid</option>
+                                    <option value="Onsite">Onsite</option>
+                                </select>
+                            </div>
+                            <div class="control-item">
+                                <label for="filter-hours">Max Age (Hours)</label>
+                                <input type="number" id="filter-hours" value="24" min="1">
+                            </div>
+                        </div>
+
+                        <div class="divider"></div>
+
+                        <div class="execution-settings">
+                            <div class="control-item-row">
+                                <label for="settings-dryrun" class="switch-container">
+                                    <input type="checkbox" id="settings-dryrun" checked>
+                                    <span class="switch-label">Dry-Run Mode (Simulation)</span>
+                                </label>
+                            </div>
+                            <div class="control-item">
+                                <label for="settings-retries">API Retry Count</label>
+                                <input type="number" id="settings-retries" value="3" min="0" max="5">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-full" id="btn-run">
+                            <i class="fa-solid fa-play"></i> Trigger Automation Run
+                        </button>
+                    </form>
+                </div>
+            </aside>
+
+            <!-- Right Side: Analytics & Logs -->
+            <main class="content-main">
+                
+                <!-- Chart Area -->
+                <div class="glass-panel chart-card">
+                    <h2><i class="fa-solid fa-chart-line"></i> Daily Dispatch Analytics</h2>
+                    <div class="chart-container">
+                        <canvas id="dispatch-chart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Tabs Card -->
+                <div class="glass-panel tabs-card">
+                    <div class="tabs-header">
+                        <button class="tab-btn active" data-tab="tab-jobs"><i class="fa-solid fa-list"></i> Jobs Table</button>
+                        <button class="tab-btn" data-tab="tab-logs"><i class="fa-solid fa-history"></i> Dispatch History</button>
+                    </div>
+
+                    <div class="tab-content active" id="tab-jobs">
+                        <div class="table-actions">
+                            <input type="text" id="search-jobs-table" placeholder="Filter table records locally...">
+                            <button class="btn btn-icon" id="btn-refresh-jobs" title="Reload Jobs"><i class="fa-solid fa-rotate"></i></button>
+                        </div>
+                        <div class="table-wrapper">
+                            <table id="table-jobs">
+                                <thead>
+                                    <tr>
+                                        <th>Title</th>
+                                        <th>Company</th>
+                                        <th>Location</th>
+                                        <th>Remote</th>
+                                        <th>Recruiter</th>
+                                        <th>Posted Time</th>
+                                        <th>URL</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td colspan="7" class="td-center">No jobs imported yet. Upload a CSV.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="tab-logs">
+                        <div class="table-actions">
+                            <input type="text" id="search-logs-table" placeholder="Filter logs locally...">
+                            <button class="btn btn-icon" id="btn-refresh-logs" title="Reload Logs"><i class="fa-solid fa-rotate"></i></button>
+                        </div>
+                        <div class="table-wrapper">
+                            <table id="table-logs">
+                                <thead>
+                                    <tr>
+                                        <th>Applied At</th>
+                                        <th>Recruiter Email</th>
+                                        <th>Job Title</th>
+                                        <th>Company</th>
+                                        <th>Status</th>
+                                        <th>Details</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td colspan="6" class="td-center">No application attempts triggered yet.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast hidden"></div>
+
+    <!-- JS Scripts -->
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

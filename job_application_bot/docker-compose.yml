@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  app:
+    build: .
+    container_name: job_application_assistant
+    ports:
+      - "8000:8000"
+    volumes:
+      # Bind-mount the entire workspace to sync tokens, databases, resumes, and code
+      - .:/app
+    environment:
+      - EMAIL_ADDRESS=your_email@gmail.com
+      - CLIENT_SECRET=credentials.json
+      - TOKEN_PATH=token.json
+      - RESUME_PATH=resume/resume.pdf
+      - DATABASE_URL=sqlite:///data/automation.db
+    restart: unless-stopped

@@ -1,0 +1,17 @@
+Timestamp,Recruiter,Email,Company,Job URL,Status
+2026-07-07 00:15:21,Alice Johnson,recruiter1@gmail.com,TechSoft Corp,https://example.com/jobs/java-contract-1,Dry-Run Success
+2026-07-07 00:15:21,Bob Smith,recruiter2@gmail.com,CloudSystems Ltd,https://example.com/jobs/java-contract-2,Dry-Run Success
+2026-07-07 00:15:21,Charlie Brown,recruiter3@gmail.com,DevCorp,https://example.com/jobs/java-contract-3,Dry-Run Success
+2026-07-07 00:15:21,Grace Hopper,invalid-email-format,Future Corp,https://example.com/jobs/java-invalid-email,Invalid Email
+2026-07-07 00:15:26,Alice Johnson,recruiter1@gmail.com,TechSoft Corp,https://example.com/jobs/java-contract-1,Skipped
+2026-07-07 00:15:26,Bob Smith,recruiter2@gmail.com,CloudSystems Ltd,https://example.com/jobs/java-contract-2,Skipped
+2026-07-07 00:15:26,Charlie Brown,recruiter3@gmail.com,DevCorp,https://example.com/jobs/java-contract-3,Skipped
+2026-07-07 00:15:26,Grace Hopper,invalid-email-format,Future Corp,https://example.com/jobs/java-invalid-email,Invalid Email
+2026-07-07 00:17:21,Alice Johnson,recruiter1@gmail.com,TechSoft Corp,https://example.com/jobs/java-contract-1,Skipped
+2026-07-07 00:17:21,Bob Smith,recruiter2@gmail.com,CloudSystems Ltd,https://example.com/jobs/java-contract-2,Skipped
+2026-07-07 00:17:21,Charlie Brown,recruiter3@gmail.com,DevCorp,https://example.com/jobs/java-contract-3,Skipped
+2026-07-07 00:17:21,Grace Hopper,invalid-email-format,Future Corp,https://example.com/jobs/java-invalid-email,Invalid Email
+2026-07-07 00:17:47,Alice Johnson,recruiter1@gmail.com,TechSoft Corp,https://example.com/jobs/java-contract-1,Skipped
+2026-07-07 00:17:47,Bob Smith,recruiter2@gmail.com,CloudSystems Ltd,https://example.com/jobs/java-contract-2,Skipped
+2026-07-07 00:17:47,Charlie Brown,recruiter3@gmail.com,DevCorp,https://example.com/jobs/java-contract-3,Skipped
+2026-07-07 00:17:47,Grace Hopper,invalid-email-format,Future Corp,https://example.com/jobs/java-invalid-email,Invalid Email

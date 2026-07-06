@@ -1,0 +1,8 @@
+Job Title,Company,Recruiter Name,Recruiter Email,Employment Type,Posted Time,Job URL,Location,Experience,Remote/Hybrid/Onsite
+Java Developer,TechSoft Corp,Alice Johnson,recruiter1@gmail.com,Contract,2 hours ago,https://example.com/jobs/java-contract-1,London,Senior,Remote
+Senior Java Developer,CloudSystems Ltd,Bob Smith,recruiter2@gmail.com,Contract,5 hours ago,https://example.com/jobs/java-contract-2,New York,Senior,Hybrid
+Java Developer (Spring Boot),DevCorp,Charlie Brown,recruiter3@gmail.com,Contract,just now,https://example.com/jobs/java-contract-3,San Francisco,Mid-Level,Remote
+Python Developer,PyCompany,Dave Miller,dave@example.com,Full-Time,1 hour ago,https://example.com/jobs/python-1,Austin,Junior,Onsite
+Java Developer,Legacy Soft,Emma Watson,emma@example.com,Full-Time,3 hours ago,https://example.com/jobs/java-fulltime-1,Chicago,Mid-Level,Onsite
+Java Developer,Java Giants,Frank Wright,frank@example.com,Contract,5 days ago,https://example.com/jobs/java-contract-old,Boston,Lead,Remote
+Java Developer,Future Corp,Grace Hopper,invalid-email-format,Contract,30 minutes ago,https://example.com/jobs/java-invalid-email,Seattle,Senior,Remote
